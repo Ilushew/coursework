@@ -400,7 +400,7 @@ int main() {
     ));
 
     std::mt19937 rng(2302026);
-    constexpr int trials = 10;
+    constexpr int trials = 100;
 
     const char* types[] = {
         "random",
